@@ -1,0 +1,11 @@
+# 编译产物
+compiler.exe
+compiler
+*.o
+
+# 输出文件
+PAS.MED
+
+# IDE
+.vscode/
+*.user
